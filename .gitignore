@@ -1,0 +1,24 @@
+# Arduino / PlatformIO
+*.hex
+*.elf
+*.bin
+*.map
+.pio/
+build/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Temporary & Logs
+*.log
+*.tmp
+~*
+
+# Large binary audio files (keep structure via .gitkeep)
+sounds/mp3/*.mp3
+!sounds/mp3/.gitkeep
